@@ -1,0 +1,14 @@
+{
+  "currency": "INR",
+  "period_timezone": "UTC",
+  "free": {
+    "id": "free", "name": "FREE", "price_monthly": 0, "monthly_analyses": 2,
+    "available": true,
+    "features": ["Truth Roast", "Truth Check", "Truth Score", "ATS analysis", "Basic JD Match", "Recruiter View"]
+  },
+  "plus": {
+    "id": "plus", "name": "PLUS", "price_monthly": 59, "monthly_analyses": 5,
+    "available": false,
+    "features": ["Everything in Free", "More iterations for your applications"]
+  }
+}

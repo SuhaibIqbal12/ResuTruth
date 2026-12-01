@@ -1,0 +1,43 @@
+name: Release checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      ENVIRONMENT: test
+      AUTH_REQUIRED: "false"
+      AI_PROVIDER: none
+      RAZORPAY_ENABLED: "false"
+      NEXT_TELEMETRY_DISABLED: "1"
+      NEXT_PUBLIC_API_URL: http://127.0.0.1:8001
+      NEXT_PUBLIC_SUPABASE_URL: https://resutruth-test.supabase.co
+      NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: sb_publishable_synthetic_test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: python -m venv backend/.venv
+      - run: backend/.venv/bin/python -m pip install -r backend/requirements.lock.txt -r backend/requirements-dev.txt
+      - run: backend/.venv/bin/python -m pytest -q backend/tests
+      - run: backend/.venv/bin/python -m pip_audit -r backend/requirements.lock.txt --no-deps --disable-pip
+      - run: npm ci
+        working-directory: frontend
+      - run: npm audit --omit=dev --audit-level=high
+        working-directory: frontend
+      - run: npm run lint && npm run typecheck && npm test && npm run test:db && npm run build
+        working-directory: frontend
+      - run: npx playwright install --with-deps chromium
+        working-directory: frontend
+      - run: npm run test:e2e
+        working-directory: frontend
+      - run: npm run test:e2e:dev
+        working-directory: frontend

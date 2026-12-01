@@ -1,0 +1,34 @@
+# Free is a portfolio/staging preview, not an always-on production SLA.
+# Review billing in Render before changing the compute plan; nothing is provisioned by this file alone.
+services:
+  - type: web
+    name: resutruth-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r backend/requirements.lock.txt
+    startCommand: sh backend/scripts/start.sh
+    healthCheckPath: /health
+    autoDeployTrigger: "off"
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.14
+      - key: ENVIRONMENT
+        value: production
+      - key: AUTH_REQUIRED
+        value: "true"
+      - key: CORS_ORIGINS
+        sync: false
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_PUBLISHABLE_KEY
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: AI_PROVIDER
+        value: groq
+      - key: GROQ_API_KEY
+        sync: false
+      - key: GROQ_MODEL
+        value: openai/gpt-oss-120b
+      - key: RAZORPAY_ENABLED
+        value: "false"

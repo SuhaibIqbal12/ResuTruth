@@ -1,0 +1,1373 @@
+{
+  "recruiter_view": {
+    "heading": "Likely first-impression signals",
+    "disclaimer": "A concise simulation based on visible resume evidence and your selected context, not a prediction of what every recruiter thinks.",
+    "positioning": {
+      "text": "Student / Fresher targeting Backend Engineer roles",
+      "quote": null,
+      "page_number": null,
+      "source": "user_selected_context",
+      "finding_id": null
+    },
+    "strongest_evidence": [
+      {
+        "text": "A visible example of applied work; review the quoted contribution.",
+        "quote": "- Built a reporting API using Python and PostgreSQL for student teams.",
+        "page_number": 1,
+        "source": "resume",
+        "finding_id": null
+      },
+      {
+        "text": "A visible example of applied work; review the quoted contribution.",
+        "quote": "- Designed a batch import pipeline with validation and error reporting.",
+        "page_number": 1,
+        "source": "resume",
+        "finding_id": null
+      },
+      {
+        "text": "A visible example of applied work; review the quoted contribution.",
+        "quote": "- Developed a Python reporting workflow for internal data review.",
+        "page_number": 2,
+        "source": "resume",
+        "finding_id": null
+      }
+    ],
+    "top_concerns": [
+      {
+        "text": "The passage identifies the tool and audience, but gives limited evidence of the outcome.",
+        "quote": "Built a reporting API using Python and PostgreSQL for student teams.",
+        "page_number": 1,
+        "source": "resume",
+        "finding_id": "ai-1"
+      }
+    ],
+    "missing_evidence": [
+      {
+        "text": "The job description asks for AWS, but this resume does not currently provide evidence of AWS.",
+        "quote": null,
+        "page_number": null,
+        "source": "resume_and_jd",
+        "finding_id": null
+      },
+      {
+        "text": "The job description asks for REST APIs, but this resume does not currently provide evidence of REST APIs.",
+        "quote": null,
+        "page_number": null,
+        "source": "resume_and_jd",
+        "finding_id": null
+      }
+    ],
+    "strongest_project": {
+      "text": "Most detailed visible project example in the extracted text; this is a heuristic selection, not a hiring judgment.",
+      "quote": "- Built a reporting API using Python and PostgreSQL for student teams.",
+      "page_number": 1,
+      "source": "resume",
+      "finding_id": null
+    },
+    "differentiation": {
+      "text": "A visible example of applied work; review the quoted contribution.",
+      "quote": "- Built a reporting API using Python and PostgreSQL for student teams.",
+      "page_number": 1,
+      "source": "resume",
+      "finding_id": null
+    },
+    "immediately_clear": [
+      {
+        "text": "A visible example of applied work; review the quoted contribution.",
+        "quote": "- Built a reporting API using Python and PostgreSQL for student teams.",
+        "page_number": 1,
+        "source": "resume",
+        "finding_id": null
+      },
+      {
+        "text": "A visible example of applied work; review the quoted contribution.",
+        "quote": "- Designed a batch import pipeline with validation and error reporting.",
+        "page_number": 1,
+        "source": "resume",
+        "finding_id": null
+      }
+    ],
+    "unclear": [
+      {
+        "text": "The passage identifies the tool and audience, but gives limited evidence of the outcome.",
+        "quote": "Built a reporting API using Python and PostgreSQL for student teams.",
+        "page_number": 1,
+        "source": "resume",
+        "finding_id": "ai-1"
+      },
+      {
+        "text": "The job description asks for AWS, but this resume does not currently provide evidence of AWS.",
+        "quote": null,
+        "page_number": null,
+        "source": "resume_and_jd",
+        "finding_id": null
+      },
+      {
+        "text": "The job description asks for REST APIs, but this resume does not currently provide evidence of REST APIs.",
+        "quote": null,
+        "page_number": null,
+        "source": "resume_and_jd",
+        "finding_id": null
+      }
+    ],
+    "memorable": [
+      {
+        "text": "Most detailed visible project example in the extracted text; this is a heuristic selection, not a hiring judgment.",
+        "quote": "- Built a reporting API using Python and PostgreSQL for student teams.",
+        "page_number": 1,
+        "source": "resume",
+        "finding_id": null
+      }
+    ],
+    "may_create_doubt": [
+      {
+        "text": "The passage identifies the tool and audience, but gives limited evidence of the outcome.",
+        "quote": "Built a reporting API using Python and PostgreSQL for student teams.",
+        "page_number": 1,
+        "source": "resume",
+        "finding_id": "ai-1"
+      }
+    ],
+    "interview_questions": [
+      {
+        "text": "The JD requests AWS. What relevant experience can you truthfully discuss, or how would you approach learning it?",
+        "quote": null,
+        "page_number": null,
+        "source": "resume_and_jd",
+        "finding_id": null
+      },
+      {
+        "text": "The JD requests Docker. What relevant experience can you truthfully discuss, or how would you approach learning it?",
+        "quote": null,
+        "page_number": null,
+        "source": "resume_and_jd",
+        "finding_id": null
+      },
+      {
+        "text": "The JD requests REST APIs. What relevant experience can you truthfully discuss, or how would you approach learning it?",
+        "quote": null,
+        "page_number": null,
+        "source": "resume_and_jd",
+        "finding_id": null
+      },
+      {
+        "text": "For this example, what did you personally build, which technical decisions did you make, and how did you check that it worked?",
+        "quote": "- Built a reporting API using Python and PostgreSQL for student teams.",
+        "page_number": 1,
+        "source": "resume",
+        "finding_id": null
+      },
+      {
+        "text": "For this example, what did you personally build, which technical decisions did you make, and how did you check that it worked?",
+        "quote": "- Designed a batch import pipeline with validation and error reporting.",
+        "page_number": 1,
+        "source": "resume",
+        "finding_id": null
+      }
+    ]
+  },
+  "usage": {
+    "counted": false,
+    "message": "Local development mode: sign-in and monthly usage limits are disabled."
+  },
+  "message": "Extraction successful",
+  "document": {
+    "page_count": 2,
+    "full_text": "ALEX MORGAN\n\nSOFTWARE ENGINEER / SYNTHETIC TEST RESUME\n\nalex@example.com | +91 9876543210 | github.com/example\n\nPROFILE\n\nStudent building practical tools with clear, testable code.\n\nEDUCATION\n\nB.Tech Computer Science | Expected Graduation: May 2027\n\nTECHNICAL SKILLS\n\nPython, PostgreSQL, SQL, Git, Docker\n\nPROJECTS\n\nReporting Service | Python, PostgreSQL\n\n- Built a reporting API using Python and PostgreSQL for student teams.\n\n- Implemented request validation and documented error handling.\n\nData Import Tool\n\n- Designed a batch import pipeline with validation and error reporting.\n\nSYNTHETIC RESUME FOR AUTOMATED TESTING / PAGE 1\n\nALEX MORGAN\n\nSOFTWARE ENGINEER / SYNTHETIC TEST RESUME\n\nalex@example.com | +91 9876543210 | github.com/example\n\nEXPERIENCE\n\nSoftware Intern | Example Organization | Jan 2025 - Jan 2024\n\n- Developed a Python reporting workflow for internal data review.\n\n- Tested SQL transformations and documented edge cases.\n\nPROJECTS\n\nService Dashboard\n\n- Created a React interface for reviewing pipeline job status.\n\n- Integrated error reporting and a repeatable local test setup.\n\nSYNTHETIC RESUME FOR AUTOMATED TESTING / PAGE 2",
+    "pages": [
+      {
+        "page_number": 1,
+        "width": 595.0,
+        "height": 842.0,
+        "rotation": 0,
+        "text": "ALEX MORGAN\n\nSOFTWARE ENGINEER / SYNTHETIC TEST RESUME\n\nalex@example.com | +91 9876543210 | github.com/example\n\nPROFILE\n\nStudent building practical tools with clear, testable code.\n\nEDUCATION\n\nB.Tech Computer Science | Expected Graduation: May 2027\n\nTECHNICAL SKILLS\n\nPython, PostgreSQL, SQL, Git, Docker\n\nPROJECTS\n\nReporting Service | Python, PostgreSQL\n\n- Built a reporting API using Python and PostgreSQL for student teams.\n\n- Implemented request validation and documented error handling.\n\nData Import Tool\n\n- Designed a batch import pipeline with validation and error reporting.\n\nSYNTHETIC RESUME FOR AUTOMATED TESTING / PAGE 1",
+        "blocks": [
+          {
+            "id": "p1-b0",
+            "text": "ALEX MORGAN",
+            "page_number": 1,
+            "x0": 42.0,
+            "y0": 23.389999389648438,
+            "x1": 214.50001525878906,
+            "y1": 55.06100082397461,
+            "page_width": 595.0,
+            "page_height": 842.0
+          },
+          {
+            "id": "p1-b1",
+            "text": "SOFTWARE ENGINEER / SYNTHETIC TEST RESUME",
+            "page_number": 1,
+            "x0": 42.0,
+            "y0": 60.32500076293945,
+            "x1": 267.531005859375,
+            "y1": 72.69100189208984,
+            "page_width": 595.0,
+            "page_height": 842.0
+          },
+          {
+            "id": "p1-b2",
+            "text": "alex@example.com | +91 9876543210 | github.com/example",
+            "page_number": 1,
+            "x0": 42.0,
+            "y0": 80.32499694824219,
+            "x1": 294.1889343261719,
+            "y1": 92.69100189208984,
+            "page_width": 595.0,
+            "page_height": 842.0
+          },
+          {
+            "id": "p1-b3",
+            "text": "PROFILE",
+            "page_number": 1,
+            "x0": 42.0,
+            "y0": 119.30000305175781,
+            "x1": 85.34000396728516,
+            "y1": 133.07000732421875,
+            "page_width": 595.0,
+            "page_height": 842.0
+          },
+          {
+            "id": "p1-b4",
+            "text": "Student building practical tools with clear, testable code.",
+            "page_number": 1,
+            "x0": 42.0,
+            "y0": 153.89500427246094,
+            "x1": 275.5430908203125,
+            "y1": 166.8105926513672,
+            "page_width": 595.0,
+            "page_height": 842.0
+          },
+          {
+            "id": "p1-b5",
+            "text": "EDUCATION",
+            "page_number": 1,
+            "x0": 42.0,
+            "y0": 180.3000030517578,
+            "x1": 101.44000244140625,
+            "y1": 194.07000732421875,
+            "page_width": 595.0,
+            "page_height": 842.0
+          },
+          {
+            "id": "p1-b6",
+            "text": "B.Tech Computer Science | Expected Graduation: May 2027",
+            "page_number": 1,
+            "x0": 42.0,
+            "y0": 214.89500427246094,
+            "x1": 294.1832275390625,
+            "y1": 227.8105926513672,
+            "page_width": 595.0,
+            "page_height": 842.0
+          },
+          {
+            "id": "p1-b7",
+            "text": "TECHNICAL SKILLS",
+            "page_number": 1,
+            "x0": 42.0,
+            "y0": 241.3000030517578,
+            "x1": 138.11000061035156,
+            "y1": 255.07000732421875,
+            "page_width": 595.0,
+            "page_height": 842.0
+          },
+          {
+            "id": "p1-b8",
+            "text": "Python, PostgreSQL, SQL, Git, Docker",
+            "page_number": 1,
+            "x0": 42.0,
+            "y0": 275.8949890136719,
+            "x1": 203.9620361328125,
+            "y1": 288.81060791015625,
+            "page_width": 595.0,
+            "page_height": 842.0
+          },
+          {
+            "id": "p1-b9",
+            "text": "PROJECTS",
+            "page_number": 1,
+            "x0": 42.0,
+            "y0": 302.29998779296875,
+            "x1": 95.9000015258789,
+            "y1": 316.07000732421875,
+            "page_width": 595.0,
+            "page_height": 842.0
+          },
+          {
+            "id": "p1-b10",
+            "text": "Reporting Service | Python, PostgreSQL",
+            "page_number": 1,
+            "x0": 42.0,
+            "y0": 336.8949890136719,
+            "x1": 210.06259155273438,
+            "y1": 349.81060791015625,
+            "page_width": 595.0,
+            "page_height": 842.0
+          },
+          {
+            "id": "p1-b11",
+            "text": "- Built a reporting API using Python and PostgreSQL for student teams.",
+            "page_number": 1,
+            "x0": 42.0,
+            "y0": 363.8949890136719,
+            "x1": 338.2503967285156,
+            "y1": 376.81060791015625,
+            "page_width": 595.0,
+            "page_height": 842.0
+          },
+          {
+            "id": "p1-b12",
+            "text": "- Implemented request validation and documented error handling.",
+            "page_number": 1,
+            "x0": 42.0,
+            "y0": 390.8949890136719,
+            "x1": 314.2051696777344,
+            "y1": 403.81060791015625,
+            "page_width": 595.0,
+            "page_height": 842.0
+          },
+          {
+            "id": "p1-b13",
+            "text": "Data Import Tool",
+            "page_number": 1,
+            "x0": 42.0,
+            "y0": 417.8949890136719,
+            "x1": 112.00180053710938,
+            "y1": 430.81060791015625,
+            "page_width": 595.0,
+            "page_height": 842.0
+          },
+          {
+            "id": "p1-b14",
+            "text": "- Designed a batch import pipeline with validation and error reporting.",
+            "page_number": 1,
+            "x0": 42.0,
+            "y0": 444.8949890136719,
+            "x1": 329.3392028808594,
+            "y1": 457.81060791015625,
+            "page_width": 595.0,
+            "page_height": 842.0
+          },
+          {
+            "id": "p1-b15",
+            "text": "SYNTHETIC RESUME FOR AUTOMATED TESTING / PAGE 1",
+            "page_number": 1,
+            "x0": 42.0,
+            "y0": 786.4000244140625,
+            "x1": 272.26397705078125,
+            "y1": 797.3920288085938,
+            "page_width": 595.0,
+            "page_height": 842.0
+          }
+        ]
+      },
+      {
+        "page_number": 2,
+        "width": 595.0,
+        "height": 842.0,
+        "rotation": 0,
+        "text": "ALEX MORGAN\n\nSOFTWARE ENGINEER / SYNTHETIC TEST RESUME\n\nalex@example.com | +91 9876543210 | github.com/example\n\nEXPERIENCE\n\nSoftware Intern | Example Organization | Jan 2025 - Jan 2024\n\n- Developed a Python reporting workflow for internal data review.\n\n- Tested SQL transformations and documented edge cases.\n\nPROJECTS\n\nService Dashboard\n\n- Created a React interface for reviewing pipeline job status.\n\n- Integrated error reporting and a repeatable local test setup.\n\nSYNTHETIC RESUME FOR AUTOMATED TESTING / PAGE 2",
+        "blocks": [
+          {
+            "id": "p2-b0",
+            "text": "ALEX MORGAN",
+            "page_number": 2,
+            "x0": 42.0,
+            "y0": 23.389999389648438,
+            "x1": 214.50001525878906,
+            "y1": 55.06100082397461,
+            "page_width": 595.0,
+            "page_height": 842.0
+          },
+          {
+            "id": "p2-b1",
+            "text": "SOFTWARE ENGINEER / SYNTHETIC TEST RESUME",
+            "page_number": 2,
+            "x0": 42.0,
+            "y0": 60.32500076293945,
+            "x1": 267.531005859375,
+            "y1": 72.69100189208984,
+            "page_width": 595.0,
+            "page_height": 842.0
+          },
+          {
+            "id": "p2-b2",
+            "text": "alex@example.com | +91 9876543210 | github.com/example",
+            "page_number": 2,
+            "x0": 42.0,
+            "y0": 80.32499694824219,
+            "x1": 294.1889343261719,
+            "y1": 92.69100189208984,
+            "page_width": 595.0,
+            "page_height": 842.0
+          },
+          {
+            "id": "p2-b3",
+            "text": "EXPERIENCE",
+            "page_number": 2,
+            "x0": 42.0,
+            "y0": 119.30000305175781,
+            "x1": 106.46000671386719,
+            "y1": 133.07000732421875,
+            "page_width": 595.0,
+            "page_height": 842.0
+          },
+          {
+            "id": "p2-b4",
+            "text": "Software Intern | Example Organization | Jan 2025 - Jan 2024",
+            "page_number": 2,
+            "x0": 42.0,
+            "y0": 153.89500427246094,
+            "x1": 299.24981689453125,
+            "y1": 166.8105926513672,
+            "page_width": 595.0,
+            "page_height": 842.0
+          },
+          {
+            "id": "p2-b5",
+            "text": "- Developed a Python reporting workflow for internal data review.",
+            "page_number": 2,
+            "x0": 42.0,
+            "y0": 180.89500427246094,
+            "x1": 311.5732116699219,
+            "y1": 193.8105926513672,
+            "page_width": 595.0,
+            "page_height": 842.0
+          },
+          {
+            "id": "p2-b6",
+            "text": "- Tested SQL transformations and documented edge cases.",
+            "page_number": 2,
+            "x0": 42.0,
+            "y0": 207.89500427246094,
+            "x1": 291.2221984863281,
+            "y1": 220.8105926513672,
+            "page_width": 595.0,
+            "page_height": 842.0
+          },
+          {
+            "id": "p2-b7",
+            "text": "PROJECTS",
+            "page_number": 2,
+            "x0": 42.0,
+            "y0": 234.3000030517578,
+            "x1": 95.9000015258789,
+            "y1": 248.07000732421875,
+            "page_width": 595.0,
+            "page_height": 842.0
+          },
+          {
+            "id": "p2-b8",
+            "text": "Service Dashboard",
+            "page_number": 2,
+            "x0": 42.0,
+            "y0": 268.8949890136719,
+            "x1": 121.92820739746094,
+            "y1": 281.81060791015625,
+            "page_width": 595.0,
+            "page_height": 842.0
+          },
+          {
+            "id": "p2-b9",
+            "text": "- Created a React interface for reviewing pipeline job status.",
+            "page_number": 2,
+            "x0": 42.0,
+            "y0": 295.8949890136719,
+            "x1": 291.20343017578125,
+            "y1": 308.81060791015625,
+            "page_width": 595.0,
+            "page_height": 842.0
+          },
+          {
+            "id": "p2-b10",
+            "text": "- Integrated error reporting and a repeatable local test setup.",
+            "page_number": 2,
+            "x0": 42.0,
+            "y0": 322.8949890136719,
+            "x1": 293.31842041015625,
+            "y1": 335.81060791015625,
+            "page_width": 595.0,
+            "page_height": 842.0
+          },
+          {
+            "id": "p2-b11",
+            "text": "SYNTHETIC RESUME FOR AUTOMATED TESTING / PAGE 2",
+            "page_number": 2,
+            "x0": 42.0,
+            "y0": 786.4000244140625,
+            "x1": 272.26397705078125,
+            "y1": 797.3920288085938,
+            "page_width": 595.0,
+            "page_height": 842.0
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "coordinate_system": "unrotated page points, top-left origin",
+    "warnings": []
+  },
+  "analysis": {
+    "metrics": {
+      "page_count": 2,
+      "word_count": 146,
+      "bullet_count": 7,
+      "quantified_bullet_count": 0,
+      "quantified_bullet_ratio": 0.0,
+      "project_count": 5,
+      "experience_entry_count": 1,
+      "skill_count": 5,
+      "detected_sections": [
+        "contact",
+        "summary",
+        "education",
+        "skills",
+        "projects",
+        "other",
+        "experience"
+      ],
+      "detected_links": [
+        "https://github.com/example"
+      ]
+    },
+    "sections": [
+      {
+        "id": "section-1",
+        "kind": "contact",
+        "heading": null,
+        "page_number": 1,
+        "confidence": 0.5,
+        "text": "ALEX MORGAN\nSOFTWARE ENGINEER / SYNTHETIC TEST RESUME\nalex@example.com | +91 9876543210 | github.com/example",
+        "block_ids": [
+          "p1-b0",
+          "p1-b1",
+          "p1-b2"
+        ]
+      },
+      {
+        "id": "section-2",
+        "kind": "summary",
+        "heading": "PROFILE",
+        "page_number": 1,
+        "confidence": 0.85,
+        "text": "Student building practical tools with clear, testable code.",
+        "block_ids": [
+          "p1-b3",
+          "p1-b4"
+        ]
+      },
+      {
+        "id": "section-3",
+        "kind": "education",
+        "heading": "EDUCATION",
+        "page_number": 1,
+        "confidence": 0.85,
+        "text": "B.Tech Computer Science | Expected Graduation: May 2027",
+        "block_ids": [
+          "p1-b5",
+          "p1-b6"
+        ]
+      },
+      {
+        "id": "section-4",
+        "kind": "skills",
+        "heading": "TECHNICAL SKILLS",
+        "page_number": 1,
+        "confidence": 0.85,
+        "text": "Python, PostgreSQL, SQL, Git, Docker",
+        "block_ids": [
+          "p1-b7",
+          "p1-b8"
+        ]
+      },
+      {
+        "id": "section-5",
+        "kind": "projects",
+        "heading": "PROJECTS",
+        "page_number": 1,
+        "confidence": 0.85,
+        "text": "Reporting Service | Python, PostgreSQL\n- Built a reporting API using Python and PostgreSQL for student teams.\n- Implemented request validation and documented error handling.\nData Import Tool\n- Designed a batch import pipeline with validation and error reporting.\nSYNTHETIC RESUME FOR AUTOMATED TESTING / PAGE 1",
+        "block_ids": [
+          "p1-b9",
+          "p1-b10",
+          "p1-b11",
+          "p1-b12",
+          "p1-b13",
+          "p1-b14",
+          "p1-b15"
+        ]
+      },
+      {
+        "id": "section-6",
+        "kind": "other",
+        "heading": "ALEX MORGAN",
+        "page_number": 2,
+        "confidence": 0.4,
+        "text": "SOFTWARE ENGINEER / SYNTHETIC TEST RESUME\nalex@example.com | +91 9876543210 | github.com/example",
+        "block_ids": [
+          "p2-b0",
+          "p2-b1",
+          "p2-b2"
+        ]
+      },
+      {
+        "id": "section-7",
+        "kind": "experience",
+        "heading": "EXPERIENCE",
+        "page_number": 2,
+        "confidence": 0.85,
+        "text": "Software Intern | Example Organization | Jan 2025 - Jan 2024\n- Developed a Python reporting workflow for internal data review.\n- Tested SQL transformations and documented edge cases.",
+        "block_ids": [
+          "p2-b3",
+          "p2-b4",
+          "p2-b5",
+          "p2-b6"
+        ]
+      },
+      {
+        "id": "section-8",
+        "kind": "projects",
+        "heading": "PROJECTS",
+        "page_number": 2,
+        "confidence": 0.85,
+        "text": "Service Dashboard\n- Created a React interface for reviewing pipeline job status.\n- Integrated error reporting and a repeatable local test setup.\nSYNTHETIC RESUME FOR AUTOMATED TESTING / PAGE 2",
+        "block_ids": [
+          "p2-b7",
+          "p2-b8",
+          "p2-b9",
+          "p2-b10",
+          "p2-b11"
+        ]
+      }
+    ],
+    "contacts": {
+      "emails": [
+        "alex@example.com"
+      ],
+      "phones": [
+        "+91 9876543210"
+      ],
+      "linkedin": [],
+      "github": [
+        "https://github.com/example"
+      ],
+      "portfolio_urls": []
+    },
+    "dates": [
+      {
+        "text": "May 2027",
+        "section": "education",
+        "page_number": 1,
+        "block_id": "p1-b6",
+        "start_year": 2027,
+        "start_month": 5,
+        "end_year": null,
+        "end_month": null,
+        "expected": true
+      },
+      {
+        "text": "Jan 2025 - Jan 2024",
+        "section": "experience",
+        "page_number": 2,
+        "block_id": "p2-b4",
+        "start_year": 2025,
+        "start_month": 1,
+        "end_year": 2024,
+        "end_month": 1,
+        "expected": false
+      }
+    ],
+    "findings": [
+      {
+        "id": "dates.reversed.0:p2-b4",
+        "section": null,
+        "category": "dates",
+        "title": "Date range ends before it starts",
+        "severity": "warning",
+        "finding_type": "DETERMINISTIC",
+        "verification_status": "VERIFIED",
+        "confidence": 1.0,
+        "quote": "Software Intern | Example Organization | Jan 2025 - Jan 2024",
+        "page_number": 2,
+        "bounding_box": {
+          "x0": 42.0,
+          "y0": 153.89500427246094,
+          "x1": 299.24981689453125,
+          "y1": 166.8105926513672,
+          "page_width": 595.0,
+          "page_height": 842.0
+        },
+        "explanation": "The explicit range Jan 2025 - Jan 2024 has an end earlier than its start.",
+        "why_it_matters": "A reversed range can make your timeline harder to understand.",
+        "suggestion": "Check these dates against your records and correct the range if needed.",
+        "requires_user_verification": false,
+        "evidence_matched": false,
+        "evidence_match_score": 0.0,
+        "evidence_match_method": null,
+        "evidence_block_ids": []
+      },
+      {
+        "id": "contact.missing.linkedin:document",
+        "section": null,
+        "category": "contact",
+        "title": "No LinkedIn URL detected",
+        "severity": "info",
+        "finding_type": "DETERMINISTIC",
+        "verification_status": "NEEDS_USER_VERIFICATION",
+        "confidence": 1.0,
+        "quote": null,
+        "page_number": null,
+        "bounding_box": null,
+        "explanation": "No supported LinkedIn pattern was found in the extracted text or web-link annotations.",
+        "why_it_matters": "A relevant professional link can provide additional context; it is optional.",
+        "suggestion": "Check the original PDF. Add a relevant link only if you have one.",
+        "requires_user_verification": true,
+        "evidence_matched": false,
+        "evidence_match_score": 0.0,
+        "evidence_match_method": null,
+        "evidence_block_ids": []
+      },
+      {
+        "id": "contact.missing.portfolio:document",
+        "section": null,
+        "category": "contact",
+        "title": "No portfolio URL detected",
+        "severity": "info",
+        "finding_type": "DETERMINISTIC",
+        "verification_status": "NEEDS_USER_VERIFICATION",
+        "confidence": 1.0,
+        "quote": null,
+        "page_number": null,
+        "bounding_box": null,
+        "explanation": "No supported portfolio pattern was found in the extracted text or web-link annotations.",
+        "why_it_matters": "A relevant professional link can provide additional context; it is optional.",
+        "suggestion": "Check the original PDF. Add a relevant link only if you have one.",
+        "requires_user_verification": true,
+        "evidence_matched": false,
+        "evidence_match_score": 0.0,
+        "evidence_match_method": null,
+        "evidence_block_ids": []
+      },
+      {
+        "id": "quantification.none:document",
+        "section": null,
+        "category": "quantification",
+        "title": "No unit-bearing quantities detected in bullets",
+        "severity": "info",
+        "finding_type": "DETERMINISTIC",
+        "verification_status": "NEEDS_USER_VERIFICATION",
+        "confidence": 1.0,
+        "quote": null,
+        "page_number": null,
+        "bounding_box": null,
+        "explanation": "None of 7 detected bullets matched the supported quantity patterns; plain years and version numbers are excluded.",
+        "why_it_matters": "Quantities can give context, but impact can be qualitative and numbers are not automatically useful.",
+        "suggestion": "If a real quantity helps explain the work, include it. Do not invent numbers.",
+        "requires_user_verification": true,
+        "evidence_matched": false,
+        "evidence_match_score": 0.0,
+        "evidence_match_method": null,
+        "evidence_block_ids": []
+      }
+    ],
+    "limitations": [
+      "Section boundaries and reading order are heuristic, especially in multi-column PDFs.",
+      "Project, experience-entry and skill counts are estimates from headings, header groups and delimiters.",
+      "Phone and website detection finds patterns, not ownership, validity, or whether a website is a portfolio.",
+      "Quantification detects supported units/counts; it does not judge usefulness or semantic impact.",
+      "Dates are checked only for reversed explicit ranges; future dates are not penalized.",
+      "Evidence rectangles cover the source text block, not an exact phrase highlight.",
+      "Similar-bullet comparison is limited to the first 200 unique substantive bullets and 10 reported pairs.",
+      "No AI, OCR, JD match, resume score, or roast transformation has run."
+    ]
+  },
+  "verified_analysis": {
+    "deterministic_findings": [
+      {
+        "id": "dates.reversed.0:p2-b4",
+        "section": "experience",
+        "category": "dates",
+        "title": "Date range ends before it starts",
+        "severity": "warning",
+        "finding_type": "DETERMINISTIC",
+        "verification_status": "VERIFIED",
+        "confidence": 1.0,
+        "quote": "Software Intern | Example Organization | Jan 2025 - Jan 2024",
+        "page_number": 2,
+        "bounding_box": {
+          "x0": 42.0,
+          "y0": 153.89500427246094,
+          "x1": 299.24981689453125,
+          "y1": 166.8105926513672,
+          "page_width": 595.0,
+          "page_height": 842.0
+        },
+        "explanation": "The explicit range Jan 2025 - Jan 2024 has an end earlier than its start.",
+        "why_it_matters": "A reversed range can make your timeline harder to understand.",
+        "suggestion": "Check these dates against your records and correct the range if needed.",
+        "requires_user_verification": false,
+        "evidence_matched": false,
+        "evidence_match_score": 0.0,
+        "evidence_match_method": null,
+        "evidence_block_ids": []
+      },
+      {
+        "id": "contact.missing.linkedin:document",
+        "section": null,
+        "category": "contact",
+        "title": "No LinkedIn URL detected",
+        "severity": "info",
+        "finding_type": "DETERMINISTIC",
+        "verification_status": "NEEDS_USER_VERIFICATION",
+        "confidence": 1.0,
+        "quote": null,
+        "page_number": null,
+        "bounding_box": null,
+        "explanation": "No supported LinkedIn pattern was found in the extracted text or web-link annotations.",
+        "why_it_matters": "A relevant professional link can provide additional context; it is optional.",
+        "suggestion": "Check the original PDF. Add a relevant link only if you have one.",
+        "requires_user_verification": true,
+        "evidence_matched": false,
+        "evidence_match_score": 0.0,
+        "evidence_match_method": null,
+        "evidence_block_ids": []
+      },
+      {
+        "id": "contact.missing.portfolio:document",
+        "section": null,
+        "category": "contact",
+        "title": "No portfolio URL detected",
+        "severity": "info",
+        "finding_type": "DETERMINISTIC",
+        "verification_status": "NEEDS_USER_VERIFICATION",
+        "confidence": 1.0,
+        "quote": null,
+        "page_number": null,
+        "bounding_box": null,
+        "explanation": "No supported portfolio pattern was found in the extracted text or web-link annotations.",
+        "why_it_matters": "A relevant professional link can provide additional context; it is optional.",
+        "suggestion": "Check the original PDF. Add a relevant link only if you have one.",
+        "requires_user_verification": true,
+        "evidence_matched": false,
+        "evidence_match_score": 0.0,
+        "evidence_match_method": null,
+        "evidence_block_ids": []
+      },
+      {
+        "id": "quantification.none:document",
+        "section": null,
+        "category": "quantification",
+        "title": "No unit-bearing quantities detected in bullets",
+        "severity": "info",
+        "finding_type": "DETERMINISTIC",
+        "verification_status": "NEEDS_USER_VERIFICATION",
+        "confidence": 1.0,
+        "quote": null,
+        "page_number": null,
+        "bounding_box": null,
+        "explanation": "None of 7 detected bullets matched the supported quantity patterns; plain years and version numbers are excluded.",
+        "why_it_matters": "Quantities can give context, but impact can be qualitative and numbers are not automatically useful.",
+        "suggestion": "If a real quantity helps explain the work, include it. Do not invent numbers.",
+        "requires_user_verification": true,
+        "evidence_matched": false,
+        "evidence_match_score": 0.0,
+        "evidence_match_method": null,
+        "evidence_block_ids": []
+      }
+    ],
+    "ai_findings": [
+      {
+        "id": "ai-1",
+        "section": "projects",
+        "category": "impact",
+        "title": "The delivery is clear; the outcome needs context",
+        "severity": "improvement",
+        "finding_type": "AI_INTERPRETATION",
+        "verification_status": "INTERPRETATION",
+        "confidence": 0.9,
+        "quote": "Built a reporting API using Python and PostgreSQL for student teams.",
+        "page_number": 1,
+        "bounding_box": {
+          "x0": 42.0,
+          "y0": 363.8949890136719,
+          "x1": 338.2503967285156,
+          "y1": 376.81060791015625,
+          "page_width": 595.0,
+          "page_height": 842.0
+        },
+        "explanation": "The passage identifies the tool and audience, but gives limited evidence of the outcome.",
+        "why_it_matters": "A real outcome would make this contribution easier to evaluate.",
+        "suggestion": "Describe the observed result using [real metric] only if verified.",
+        "requires_user_verification": false,
+        "evidence_matched": true,
+        "evidence_match_score": 1.0,
+        "evidence_match_method": "exact_block",
+        "evidence_block_ids": [
+          "p1-b11"
+        ]
+      }
+    ],
+    "rubric": [
+      {
+        "dimension": "clarity",
+        "level": 3,
+        "confidence": 0.9,
+        "quote": "Built a reporting API using Python and PostgreSQL for student teams.",
+        "rationale": "This passage identifies a concrete method and audience; there is limited outcome context.",
+        "page_number": 1,
+        "bounding_box": {
+          "x0": 42.0,
+          "y0": 363.8949890136719,
+          "x1": 338.2503967285156,
+          "y1": 376.81060791015625,
+          "page_width": 595.0,
+          "page_height": 842.0
+        },
+        "verification_status": "INTERPRETATION"
+      },
+      {
+        "dimension": "impact",
+        "level": 2,
+        "confidence": 0.9,
+        "quote": "Built a reporting API using Python and PostgreSQL for student teams.",
+        "rationale": "This passage identifies a concrete method and audience; there is limited outcome context.",
+        "page_number": 1,
+        "bounding_box": {
+          "x0": 42.0,
+          "y0": 363.8949890136719,
+          "x1": 338.2503967285156,
+          "y1": 376.81060791015625,
+          "page_width": 595.0,
+          "page_height": 842.0
+        },
+        "verification_status": "INTERPRETATION"
+      },
+      {
+        "dimension": "technical_depth",
+        "level": 2,
+        "confidence": 0.9,
+        "quote": "Built a reporting API using Python and PostgreSQL for student teams.",
+        "rationale": "This passage identifies a concrete method and audience; there is limited outcome context.",
+        "page_number": 1,
+        "bounding_box": {
+          "x0": 42.0,
+          "y0": 363.8949890136719,
+          "x1": 338.2503967285156,
+          "y1": 376.81060791015625,
+          "page_width": 595.0,
+          "page_height": 842.0
+        },
+        "verification_status": "INTERPRETATION"
+      },
+      {
+        "dimension": "role_alignment",
+        "level": 3,
+        "confidence": 0.9,
+        "quote": "Built a reporting API using Python and PostgreSQL for student teams.",
+        "rationale": "This passage identifies a concrete method and audience; there is limited outcome context.",
+        "page_number": 1,
+        "bounding_box": {
+          "x0": 42.0,
+          "y0": 363.8949890136719,
+          "x1": 338.2503967285156,
+          "y1": 376.81060791015625,
+          "page_width": 595.0,
+          "page_height": 842.0
+        },
+        "verification_status": "INTERPRETATION"
+      }
+    ]
+  },
+  "ai_status": {
+    "state": "complete",
+    "warning": null,
+    "input_truncated": false
+  },
+  "options": {
+    "target_role": "Backend Engineer",
+    "experience_level": "Student / Fresher",
+    "job_description": "Backend Engineer\nRequired: Python, SQL, AWS\nPreferred: Docker\nResponsibilities\nBuild reliable REST APIs and document system design.\n2 years of professional experience.",
+    "roast_mode": "Constructive"
+  },
+  "character_count": 1148,
+  "text_block_count": 28,
+  "ai_enabled": true,
+  "scores": {
+    "version": "1.0",
+    "cards": [
+      {
+        "key": "overall",
+        "label": "Overall",
+        "value": 70,
+        "source": "weighted_available",
+        "formula": "Weighted mean of available dimensions: ATS 20, impact 20, clarity 20, depth 20, relevance 15, consistency 5",
+        "explanation": "100% of the scoring weight was assessable. Missing dimensions are excluded, not scored as zero.",
+        "rubric_samples": 0
+      },
+      {
+        "key": "ats",
+        "label": "ATS",
+        "value": 100,
+        "source": "deterministic",
+        "formula": "Text 25 + contacts 25 + headings 25 + length 25",
+        "explanation": "Structural text compatibility estimate; not a commercial ATS simulation. Optional links do not affect this score.",
+        "rubric_samples": 0
+      },
+      {
+        "key": "impact",
+        "label": "Impact",
+        "value": 50,
+        "source": "verified_ai_rubric",
+        "formula": "25 \u00d7 evidence rubric level (0\u20134)",
+        "explanation": "Subjective assessment of the quoted passage; numbers alone do not earn credit. Unavailable when no rubric passes Truth Check.",
+        "rubric_samples": 1
+      },
+      {
+        "key": "clarity",
+        "label": "Clarity",
+        "value": 92,
+        "source": "mixed",
+        "formula": "Local: 100 \u2212 capped length/repetition/empty-section deductions; with rubric: 70% local + 30% rubric",
+        "explanation": "A local readability signal; extraction blocks may merge paragraphs. Review the original PDF.",
+        "rubric_samples": 1
+      },
+      {
+        "key": "technical_depth",
+        "label": "Technical Depth",
+        "value": 50,
+        "source": "verified_ai_rubric",
+        "formula": "25 \u00d7 evidence rubric level (0\u20134)",
+        "explanation": "Subjective evidence of methods and trade-offs in the quoted passage; a skill list alone is not technical depth.",
+        "rubric_samples": 1
+      },
+      {
+        "key": "job_relevance",
+        "label": "Job Relevance",
+        "value": 54,
+        "source": "mixed",
+        "formula": "With JD and rubric: 70% JD coverage + 30% rubric; otherwise available source",
+        "explanation": "JD text coverage or evidence-based target-role interpretation; unavailable without either.",
+        "rubric_samples": 1
+      },
+      {
+        "key": "credibility",
+        "label": "Credibility",
+        "value": 80,
+        "source": "deterministic",
+        "formula": "Consistency: 100 \u2212 capped date/repetition deductions; with rubric: 70% consistency + 30% rubric",
+        "explanation": "Internal document consistency only. This does not verify honesty, certificates or real-world results.",
+        "rubric_samples": 0
+      }
+    ],
+    "assessed_weight": 100,
+    "provisional": false,
+    "disclaimer": "Editorial estimates, not hiring predictions or independent verification of claims."
+  },
+  "jd_match": {
+    "provided": true,
+    "job_title": "Backend Engineer",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "AWS",
+      "REST APIs"
+    ],
+    "preferred_skills": [
+      "Docker"
+    ],
+    "required_technologies": [
+      "Python",
+      "SQL",
+      "AWS",
+      "REST APIs"
+    ],
+    "preferred_technologies": [
+      "Docker"
+    ],
+    "important_phrases": [
+      "Python",
+      "SQL",
+      "AWS",
+      "Docker",
+      "REST APIs",
+      "system design",
+      "Build reliable REST APIs and document system design."
+    ],
+    "semantic_notes": [],
+    "technologies": [
+      "Python",
+      "SQL",
+      "AWS",
+      "Docker",
+      "REST APIs"
+    ],
+    "experience_expectations": [
+      "2 years of professional experience"
+    ],
+    "responsibilities": [
+      "Build reliable REST APIs and document system design."
+    ],
+    "keywords": [
+      "Python",
+      "SQL",
+      "AWS",
+      "Docker",
+      "REST APIs",
+      "system design"
+    ],
+    "matches": [
+      {
+        "skill": "Python",
+        "priority": "required",
+        "status": "present_evidenced",
+        "quote": "- Built a reporting API using Python and PostgreSQL for student teams.",
+        "page_number": 1,
+        "bounding_box": {
+          "x0": 42.0,
+          "y0": 363.8949890136719,
+          "x1": 338.2503967285156,
+          "y1": 376.81060791015625,
+          "page_width": 595.0,
+          "page_height": 842.0
+        },
+        "section": "projects",
+        "explanation": "Python appears alongside an action in a probable project/work section; this is resume evidence, not independent proficiency verification.",
+        "classification": "PRESENT_AND_EVIDENCED"
+      },
+      {
+        "skill": "SQL",
+        "priority": "required",
+        "status": "present_evidenced",
+        "quote": "- Tested SQL transformations and documented edge cases.",
+        "page_number": 2,
+        "bounding_box": {
+          "x0": 42.0,
+          "y0": 207.89500427246094,
+          "x1": 291.2221984863281,
+          "y1": 220.8105926513672,
+          "page_width": 595.0,
+          "page_height": 842.0
+        },
+        "section": "experience",
+        "explanation": "SQL appears alongside an action in a probable project/work section; this is resume evidence, not independent proficiency verification.",
+        "classification": "PRESENT_AND_EVIDENCED"
+      },
+      {
+        "skill": "AWS",
+        "priority": "required",
+        "status": "missing",
+        "quote": null,
+        "page_number": null,
+        "bounding_box": null,
+        "section": null,
+        "explanation": "The job description asks for AWS, but this resume does not currently provide evidence of AWS.",
+        "classification": "NOT_FOUND"
+      },
+      {
+        "skill": "Docker",
+        "priority": "preferred",
+        "status": "present_weak",
+        "quote": "Python, PostgreSQL, SQL, Git, Docker",
+        "page_number": 1,
+        "bounding_box": {
+          "x0": 42.0,
+          "y0": 275.8949890136719,
+          "x1": 203.9620361328125,
+          "y1": 288.81060791015625,
+          "page_width": 595.0,
+          "page_height": 842.0
+        },
+        "section": "skills",
+        "explanation": "Docker is mentioned, but a supported example of applying it was not detected.",
+        "classification": "PRESENT_WEAK_EVIDENCE"
+      },
+      {
+        "skill": "REST APIs",
+        "priority": "required",
+        "status": "missing",
+        "quote": null,
+        "page_number": null,
+        "bounding_box": null,
+        "section": null,
+        "explanation": "The job description asks for REST APIs, but this resume does not currently provide evidence of REST APIs.",
+        "classification": "NOT_FOUND"
+      }
+    ],
+    "scores": [
+      {
+        "key": "overall",
+        "label": "Overall JD Match",
+        "value": 45,
+        "formula": "Weighted available dimensions: required 50, keywords 25, projects 15, experience 10; renormalize available weights",
+        "explanation": "3 of 4 dimensions available; unavailable dimensions are not scored as zero."
+      },
+      {
+        "key": "required",
+        "label": "Required Skills Coverage",
+        "value": 50,
+        "formula": "100 \u00d7 (evidenced + 0.5 \u00d7 weak) / required skills",
+        "explanation": "Insufficient and missing contribute zero. No recognized required skills means unavailable."
+      },
+      {
+        "key": "keywords",
+        "label": "Keyword Coverage",
+        "value": 50,
+        "formula": "100 \u00d7 non-negated matched keywords / recognized JD keywords",
+        "explanation": "Lexical coverage does not establish proficiency."
+      },
+      {
+        "key": "projects",
+        "label": "Project Relevance",
+        "value": 20,
+        "formula": "100 \u00d7 JD skill requirements evidenced in projects / recognized JD skill requirements",
+        "explanation": "Heuristic project-section evidence coverage, not a semantic quality judgment."
+      },
+      {
+        "key": "experience",
+        "label": "Experience Alignment",
+        "value": null,
+        "formula": "min(100, 100 \u00d7 merged work months / required months)",
+        "explanation": "Only recognized professional date ranges count. Missing ranges are insufficient information; expected education dates never count as an inconsistency."
+      }
+    ],
+    "findings": [
+      {
+        "id": "jd-0",
+        "section": "projects",
+        "category": "jd_match",
+        "title": "Python \u00b7 evidence found",
+        "severity": "strength",
+        "finding_type": "DETERMINISTIC",
+        "verification_status": "VERIFIED",
+        "confidence": 0.85,
+        "quote": "- Built a reporting API using Python and PostgreSQL for student teams.",
+        "page_number": 1,
+        "bounding_box": {
+          "x0": 42.0,
+          "y0": 363.8949890136719,
+          "x1": 338.2503967285156,
+          "y1": 376.81060791015625,
+          "page_width": 595.0,
+          "page_height": 842.0
+        },
+        "explanation": "Python appears alongside an action in a probable project/work section; this is resume evidence, not independent proficiency verification.",
+        "why_it_matters": "This is a required skill detected in the pasted JD.",
+        "suggestion": "Keep the real Python example and be ready to explain your contribution.",
+        "requires_user_verification": false,
+        "evidence_matched": true,
+        "evidence_match_score": 1.0,
+        "evidence_match_method": null,
+        "evidence_block_ids": []
+      },
+      {
+        "id": "jd-1",
+        "section": "experience",
+        "category": "jd_match",
+        "title": "SQL \u00b7 evidence found",
+        "severity": "strength",
+        "finding_type": "DETERMINISTIC",
+        "verification_status": "VERIFIED",
+        "confidence": 0.85,
+        "quote": "- Tested SQL transformations and documented edge cases.",
+        "page_number": 2,
+        "bounding_box": {
+          "x0": 42.0,
+          "y0": 207.89500427246094,
+          "x1": 291.2221984863281,
+          "y1": 220.8105926513672,
+          "page_width": 595.0,
+          "page_height": 842.0
+        },
+        "explanation": "SQL appears alongside an action in a probable project/work section; this is resume evidence, not independent proficiency verification.",
+        "why_it_matters": "This is a required skill detected in the pasted JD.",
+        "suggestion": "Keep the real SQL example and be ready to explain your contribution.",
+        "requires_user_verification": false,
+        "evidence_matched": true,
+        "evidence_match_score": 1.0,
+        "evidence_match_method": null,
+        "evidence_block_ids": []
+      },
+      {
+        "id": "jd-2",
+        "section": null,
+        "category": "jd_match",
+        "title": "AWS \u00b7 not evidenced in resume",
+        "severity": "improvement",
+        "finding_type": "DETERMINISTIC",
+        "verification_status": "NEEDS_USER_VERIFICATION",
+        "confidence": 0.7,
+        "quote": null,
+        "page_number": null,
+        "bounding_box": null,
+        "explanation": "The job description asks for AWS, but this resume does not currently provide evidence of AWS.",
+        "why_it_matters": "This is a required skill detected in the pasted JD.",
+        "suggestion": "If you genuinely have AWS experience, describe a real example. Otherwise, treat this as a preparation gap; do not claim an unearned skill.",
+        "requires_user_verification": true,
+        "evidence_matched": false,
+        "evidence_match_score": 0.0,
+        "evidence_match_method": null,
+        "evidence_block_ids": []
+      },
+      {
+        "id": "jd-3",
+        "section": "skills",
+        "category": "jd_match",
+        "title": "Docker \u00b7 mention needs context",
+        "severity": "info",
+        "finding_type": "DETERMINISTIC",
+        "verification_status": "NEEDS_USER_VERIFICATION",
+        "confidence": 0.7,
+        "quote": "Python, PostgreSQL, SQL, Git, Docker",
+        "page_number": 1,
+        "bounding_box": {
+          "x0": 42.0,
+          "y0": 275.8949890136719,
+          "x1": 203.9620361328125,
+          "y1": 288.81060791015625,
+          "page_width": 595.0,
+          "page_height": 842.0
+        },
+        "explanation": "Docker is mentioned, but a supported example of applying it was not detected.",
+        "why_it_matters": "This is a preferred skill detected in the pasted JD.",
+        "suggestion": "If you genuinely have Docker experience, describe a real example. Otherwise, treat this as a preparation gap; do not claim an unearned skill.",
+        "requires_user_verification": true,
+        "evidence_matched": true,
+        "evidence_match_score": 1.0,
+        "evidence_match_method": null,
+        "evidence_block_ids": []
+      },
+      {
+        "id": "jd-4",
+        "section": null,
+        "category": "jd_match",
+        "title": "REST APIs \u00b7 not evidenced in resume",
+        "severity": "improvement",
+        "finding_type": "DETERMINISTIC",
+        "verification_status": "NEEDS_USER_VERIFICATION",
+        "confidence": 0.7,
+        "quote": null,
+        "page_number": null,
+        "bounding_box": null,
+        "explanation": "The job description asks for REST APIs, but this resume does not currently provide evidence of REST APIs.",
+        "why_it_matters": "This is a required skill detected in the pasted JD.",
+        "suggestion": "If you genuinely have REST APIs experience, describe a real example. Otherwise, treat this as a preparation gap; do not claim an unearned skill.",
+        "requires_user_verification": true,
+        "evidence_matched": false,
+        "evidence_match_score": 0.0,
+        "evidence_match_method": null,
+        "evidence_block_ids": []
+      }
+    ],
+    "interview_questions": [
+      "The JD requests AWS. What relevant experience can you truthfully discuss, or how would you approach learning it?",
+      "The JD requests Docker. What relevant experience can you truthfully discuss, or how would you approach learning it?",
+      "The JD requests REST APIs. What relevant experience can you truthfully discuss, or how would you approach learning it?",
+      "Why did you choose Python for the example in your resume? Walk through it: what did you personally implement, what trade-offs did you make, and how did you validate the outcome?",
+      "Why did you choose SQL for the example in your resume? Walk through it: what did you personally implement, what trade-offs did you make, and how did you validate the outcome?"
+    ],
+    "limitations": [
+      "JD extraction uses a documented technology vocabulary and heading patterns; unrecognized requirements can be missed.",
+      "Evidence labels describe resume text, not independent validation of a skill or employment claim.",
+      "Required/preferred grouping and responsibility extraction are heuristic; review against the pasted JD."
+    ]
+  }
+}
