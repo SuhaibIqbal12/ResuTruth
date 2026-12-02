@@ -4,7 +4,17 @@
 
 Evidence-grounded resume feedback: deterministic checks, optional AI interpretations, verified quotations, documented scores and annotations on the original PDF.
 
-**Release candidate 0.16.0 — light editorial frontend redesign; not deployed or certified production-ready.** See [START-HERE.md](START-HERE.md) for the Windows restart and Google setup instructions. Live OAuth, hosted Supabase policies, actual Groq output and public-host behavior still require the [manual launch checklist](docs/deployment.md). Razorpay is TEST-only; production payment collection is disabled. No accuracy percentage or hiring-outcome guarantee is claimed.
+[Try ResuTruth](https://resutruth.vercel.app)
+
+### The roast, up close
+
+These annotated résumé excerpts illustrate the editorial style behind Brutal and Nuclear mode.
+
+![Project bullets marked up with questions about invoice volume, ownership, and impact](docs/images/roast-projects.webp)
+
+![Technical skills marked with green checks and a challenge to demonstrate algorithm experience](docs/images/roast-skills.webp)
+
+**Release candidate 0.16.0 — light editorial frontend redesign.** See [START-HERE.md](START-HERE.md) for the Windows restart and Google setup instructions. Live OAuth, hosted Supabase policies, actual Groq output and public-host behavior still require the [manual launch checklist](docs/deployment.md). Razorpay is TEST-only; production payment collection is disabled. No accuracy percentage or hiring-outcome guarantee is claimed.
 
 [Launch review](docs/launch-review.md) · [Deployment](docs/deployment.md) · [Privacy and retention](docs/privacy-and-history.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md)
 
