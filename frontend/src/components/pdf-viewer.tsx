@@ -138,7 +138,7 @@ export function PdfViewer({
       task?.cancel();
     };
   }, [pdf, page, width, zoom]);
-  const visible = visualFindings(findings, page, selected, Math.floor(dimensions.h / 90)).sort(
+  const visible = visualFindings(findings, page, selected, Math.min(tone === "Constructive" ? 3 : tone === "Brutal" ? 7 : 12, Math.floor(dimensions.h / 100))).sort(
     (a, b) => (a.bounding_box?.y0 ?? 0) - (b.bounding_box?.y0 ?? 0),
   );
   const marks = visible
@@ -270,7 +270,7 @@ export function PdfViewer({
                     <button
                       type="button"
                       className={`annotation-note ink-${colorFor(f)} ${selected === f.id ? "selected" : ""}`}
-                      style={{ left: dimensions.w + 8, top: ys[i] }}
+                      style={{ left: dimensions.w + 8, top: ys[i], maxHeight: 76, overflow: "auto", fontStyle: tone === "Constructive" ? "normal" : "italic" }}
                       aria-label={`Open finding: ${f.title}`}
                       onClick={() => onSelect(f.id)}
                     >
@@ -306,7 +306,7 @@ export function PdfViewer({
         </button>
       </div>
       <p className="viewer-caption">
-        Up to three priority callouts per page. All findings stay in the
+        Showing {marks.length} anchored notes on this page. All findings stay in the
         analysis panel.
       </p>
     </section>
