@@ -168,7 +168,7 @@ function AccountUploadForm() {
           </p>
         ) : !auth.session ? (
           <p>
-            <Link href="/sign-in">Sign in with Google</Link> to use your monthly
+            <Link href="/sign-in">Sign in</Link> to use your monthly
             analyses. Sign in before submitting your PDF.
           </p>
         ) : auth.account ? (
@@ -402,7 +402,7 @@ function AccountUploadForm() {
             {auth.loading ? "Checking the backend and your account…" : auth.error
               ? "Analysis is paused because the account check failed. Use Retry account check above."
               : auth.required && !auth.session
-                ? <> <Link href="/sign-in">Sign in with Google</Link> to enable analysis.</>
+                ? <> <Link href="/sign-in">Sign in</Link> to enable analysis.</>
                 : quotaReached ? "Your monthly analysis limit has been reached. See your usage above."
                 : "Your account usage must be verified before analysis can start."}
           </p>

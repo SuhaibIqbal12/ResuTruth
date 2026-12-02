@@ -6,46 +6,48 @@ import { useAuth } from "./auth-provider";
 import { withTimeout } from "@/lib/timeout";
 export function SignInForm() {
   const auth = useAuth();
-  const [busy, setBusy] = useState(false);
+  const [busy, setBusy] = useState<"google" | "github" | null>(null);
   const [error, setError] = useState("");
-  async function google() {
-    setBusy(true);
+  async function signIn(provider: "google" | "github") {
+    const label = provider === "google" ? "Google" : "GitHub";
+    setBusy(provider);
     setError("");
     try {
       const client = getSupabase();
       if (!client)
         throw new Error(
-          "Google sign-in needs your Supabase project. Add NEXT_PUBLIC_SUPABASE_URL and NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY in frontend/.env.local, enable Google in Supabase, and restart the frontend. Your Groq key only enables AI analysis.",
+          "Sign-in is unavailable because Supabase is not configured.",
         );
       const { error } = await withTimeout(client.auth.signInWithOAuth({
-        provider: "google",
+        provider,
         options: { redirectTo: `${window.location.origin}/auth/callback` },
-      }), 10000, "Google sign-in did not open. Check your connection and Supabase Google settings, then try again.");
+      }), 10000, `${label} sign-in did not open. Please try again.`);
       if (error)
         throw new Error(
-          "Google sign-in could not start. Check that Google is enabled in Supabase and try again.",
+          `${label} sign-in could not start: ${error.message}`,
         );
-      setBusy(false);
+      setBusy(null);
     } catch (err) {
       setError(err instanceof Error ? err.message : "Sign-in failed.");
-      setBusy(false);
+      setBusy(null);
     }
   }
   return (
     <div className="auth-form">
-      <p>Use your Google account. No password to create or remember.</p>
+      <p>Use your Google or GitHub account. No password to create or remember.</p>
       {auth.session ? (
         <Link className="button button-primary" href="/analyze">
           Continue to analysis →
         </Link>
       ) : (
-        <button
-          className="button button-primary"
-          disabled={busy}
-          onClick={google}
-        >
-          {busy ? "Opening Google…" : "Continue with Google"}
-        </button>
+        <>
+          <button className="button button-primary" disabled={busy !== null} onClick={() => signIn("google")}>
+            {busy === "google" ? "Opening Google…" : "Continue with Google"}
+          </button>
+          <button className="button button-primary" disabled={busy !== null} onClick={() => signIn("github")}>
+            {busy === "github" ? "Opening GitHub…" : "Continue with GitHub"}
+          </button>
+        </>
       )}
       {(error || auth.error) && (
         <p role="alert" className="upload-error">
