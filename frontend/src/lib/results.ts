@@ -54,72 +54,26 @@ export function colorFor(f: Finding) {
 // Pure presentation. No mutation, calls, scores, severity or evidence changes.
 export function wording(f: Finding, tone: Tone) {
   const positive = f.severity === "strength";
-  const categoryLeads: Record<string, [string, string]> = {
-    dates: [
-      "Make this timeline easy to trust.",
-      "The timeline has tied its own shoelaces together.",
-    ],
-    contact: [
-      "Make your contact details work for you.",
-      "Only bring a link if it has receipts.",
-    ],
-    format: [
-      "Let the layout do some of the work.",
-      "The page does not need a side quest.",
-    ],
-    repetition: [
-      "Make every line earn its place.",
-      "Copy-paste has asked for a second shift.",
-    ],
-    impact: [
-      "Make the so-what easier to see.",
-      "Give the work its main-character moment.",
-    ],
-    quantification: [
-      "Use real context where it helps.",
-      "Imaginary statistics are not invited.",
-    ],
-    jd_match: [
-      "Give this requirement some context.",
-      "Let the job description meet the actual evidence.",
-    ],
-    skill_evidence: [
-      "Show the skill doing some work.",
-      "Keywords cannot do all the heavy lifting.",
-    ],
+  const jabs: Record<string, [string, string]> = {
+    repetition: ["This bullet is an encore nobody requested.", "Copy. Paste. Déjà résumé."],
+    project_quality: ["Tools got top billing. What did you design?", "Your stack has a starring role. Your decisions are an extra."],
+    technical_depth: ["Open the hood. Which choice was yours?", "A shopping list of parts never built an engine."],
+    quantification: ["How big was the win?", "Big impact, apparently. The measuring tape is still in its wrapper."],
+    impact: ["And then what changed?", "The bullet ends exactly where the interesting part should start."],
+    skill_evidence: ["Put this skill to work on the page.", "This keyword showed up dressed for a job it never interviewed for."],
+    experience_descriptions: ["Which part did you own?", "Somewhere inside this team photo is your contribution. Circle it."],
+    clarity: ["Say it in one clean sentence.", "This sentence has a smoke machine where its point should be."],
+    format: ["Give the reader a way through.", "The layout just assigned the reader homework."],
+    dates: ["Untangle the timeline.", "The reader came for a résumé and got a calendar puzzle."],
+    jd_match: ["Connect this to the role.", "The job description called. It wants a concrete example."],
   };
-  const alternatives = categoryLeads[f.category] || [
-    "This bit needs to pull its weight.",
-    "Less fog. More evidence.",
-  ];
-  const label =
-    tone === "Constructive"
-      ? positive
-        ? "Keep this."
-        : "Make this clearer."
-      : positive
-        ? tone === "Brutal"
-          ? "This earns its space."
-          : "Plot twist: this part brings the receipts."
-        : alternatives[tone === "Brutal" ? 0 : 1];
-  return {
-    title: f.title,
-    lead: label,
-    explanation: f.explanation,
-    suggestion: f.suggestion,
-    callout:
-      tone === "Constructive"
-        ? positive
-          ? "Evidence worth keeping"
-          : "Worth a closer look"
-        : tone === "Brutal"
-          ? positive
-            ? "This one earns its keep"
-            : "Give this bit a job"
-          : positive
-            ? "Receipts. Finally!"
-            : "Less fog, more facts.",
-  };
+  const punch = jabs[f.category]?.[tone === "Brutal" ? 0 : 1];
+  const lead = tone === "Constructive" ? positive ? "Keep this detail." : "Try this edit."
+    : positive ? tone === "Brutal" ? "This line earns the ink." : "Finally, a line that can defend itself."
+    : f.severity === "info" ? f.title
+    : punch ?? (tone === "Brutal" ? "Make this line earn its space." : "Red pen out. What can this line actually prove?");
+  const callout = tone === "Constructive" || f.severity === "info" ? f.title : lead;
+  return { title: f.title, lead, explanation: f.explanation, suggestion: f.suggestion, callout };
 }
 export function visualFindings(
   findings: Finding[],
@@ -127,7 +81,7 @@ export function visualFindings(
   selected: string | null,
   capacity = 3,
 ) {
-  const limit = Math.max(1,Math.min(3,capacity));
+  const limit = Math.max(1,Math.min(12,capacity));
   const anchored = findings.filter(
     (f) => f.page_number === page && !!f.bounding_box && !!f.quote,
   );
